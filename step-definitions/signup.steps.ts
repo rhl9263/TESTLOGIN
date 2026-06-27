@@ -6,10 +6,8 @@ import { LoginPage } from '../pages/login.page';
 import { DataGenerator } from '../utils/data-generator';
 import crypto from 'crypto';
 
-// Initialize playwright-bdd steps
 const { Given, When, Then } = createBdd();
 
-// Shared data container for steps within a single scenario execution context
 let userData: any;
 
 Given('user navigates to ParaBank homepage', async ({ page }) => {
